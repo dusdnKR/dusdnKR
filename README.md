@@ -96,7 +96,7 @@ I am a graduate researcher at AIMS Lab, Kyung Hee University, where I have been 
 
 | # | Title | Reg. No. |
 |:-:|-------|:--------:|
-| 1 | **대규모 언어 모델 기반 의료 의사결정 모델 학습 프로그램**<br><sub>LLM-Based Medical Decision-Making Model Training Program</sub> | `C-2026-******` |
+| 1 | **대규모 언어 모델 기반 의료 의사결정 모델 학습 프로그램**<br><sub>LLM-Based Medical Decision-Making Model Training Program</sub> | `C-2026-064511` |
 | 2 | **기억 기반 다중 에이전트 학습 및 의료 진단 시뮬레이션 프로그램**<br><sub>Memory-Based Multi-Agent Learning and Medical Diagnosis Simulation Program</sub> | `C-2026-064498` |
 | 3 | **해부학적 영역 마스킹을 이용한 뇌 자기공명영상 자기지도학습 프로그램**<br><sub>Self-Supervised Learning Program for Brain MRI Using Anatomical Region Masking</sub> | `C-2026-064497` |
 | 4 | **해부학적 다중 과제 학습과 자기 증류를 이용한 뇌 자기공명영상 특징 학습 프로그램**<br><sub>Brain MRI Feature Learning Program Using Anatomical Multi-Task Learning and Self-Distillation</sub> | `C-2026-064496` |
