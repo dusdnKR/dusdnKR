@@ -25,32 +25,97 @@ I am a graduate researcher at AIMS Lab, Kyung Hee University, where I have been 
 
 ### Education
 
-| Degree | Major | Institution | Period |
-|--------|-------|-------------|--------|
-| 🎓 **M.S.** | Software Convergence | Kyung Hee University | Mar 2025 — Present |
-| 🎓 **B.S.** | Software Convergence | Kyung Hee University | Mar 2021 — Feb 2025 |
+<table width="100%">
+<thead>
+<tr>
+<th>Degree</th>
+<th width="10000">Major</th>
+<th>Institution</th>
+<th>Period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🎓&nbsp;<strong>M.S.</strong></td>
+<td>Software Convergence</td>
+<td>Kyung&nbsp;Hee&nbsp;University</td>
+<td>Mar&nbsp;2025&nbsp;—&nbsp;Present</td>
+</tr>
+<tr>
+<td>🎓&nbsp;<strong>B.S.</strong></td>
+<td>Software Convergence</td>
+<td>Kyung&nbsp;Hee&nbsp;University</td>
+<td>Mar&nbsp;2021&nbsp;—&nbsp;Feb&nbsp;2025</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
 ### Experience
 
-| Role | Organization | Period |
-|------|-------------|--------|
-| 🌐 **Visiting Researcher** | [Global AI Frontier Lab](https://www.nyu.edu/research/research-centers-and-institutes/global-ai-frontier-lab.html), New York University | May 2026 — Jul 2026 |
-| 🔬 **Graduate Researcher** | [AIMS Lab](https://sites.google.com/view/khu-aims/home/), Kyung Hee University | Mar 2025 — Present |
-| 🤖 **LLM Engineer** | [edub.kr](https://www.edub.kr), ㈜코에듀지피티 | Sep 2023 — Present |
-| 🔬 **Undergraduate Researcher** | [AIMS Lab](https://sites.google.com/view/khu-aims/home/), Kyung Hee University | Aug 2023 — Mar 2025 |
+<table width="100%">
+<thead>
+<tr>
+<th>Role</th>
+<th width="10000">Organization</th>
+<th>Period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🌐&nbsp;<strong>Visiting&nbsp;Researcher</strong></td>
+<td><a href="https://www.nyu.edu/research/research-centers-and-institutes/global-ai-frontier-lab.html">Global AI Frontier Lab</a>, New York University</td>
+<td>May&nbsp;2026&nbsp;—&nbsp;Jul&nbsp;2026</td>
+</tr>
+<tr>
+<td>🔬&nbsp;<strong>Graduate&nbsp;Researcher</strong></td>
+<td><a href="https://sites.google.com/view/khu-aims/home/">AIMS Lab</a>, Kyung Hee University</td>
+<td>Mar&nbsp;2025&nbsp;—&nbsp;Present</td>
+</tr>
+<tr>
+<td>🤖&nbsp;<strong>LLM&nbsp;Engineer</strong></td>
+<td><a href="https://www.edub.kr">edub.kr</a>, ㈜코에듀지피티</td>
+<td>Sep&nbsp;2023&nbsp;—&nbsp;Present</td>
+</tr>
+<tr>
+<td>🔬&nbsp;<strong>Undergraduate&nbsp;Researcher</strong></td>
+<td><a href="https://sites.google.com/view/khu-aims/home/">AIMS Lab</a>, Kyung Hee University</td>
+<td>Aug&nbsp;2023&nbsp;—&nbsp;Mar&nbsp;2025</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
 ### Tech Stack
 
-| Category | |
-|----------|--------|
-| **ML / DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) |
-| **Data** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) |
-| **Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![W&B](https://img.shields.io/badge/W%26B-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) |
+<table width="100%">
+<thead>
+<tr>
+<th>Category</th>
+<th width="10000"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ML&nbsp;/&nbsp;DL</strong></td>
+<td><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white"/> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white"/> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white"/> <img alt="HuggingFace" src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black"/> <img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white"/> <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white"/> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white"/></td>
+</tr>
+<tr>
+<td><strong>Languages</strong></td>
+<td><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"/></td>
+</tr>
+<tr>
+<td><strong>Data</strong></td>
+<td><img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white"/> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white"/></td>
+</tr>
+<tr>
+<td><strong>Tools</strong></td>
+<td><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white"/> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black"/> <img alt="W&amp;amp;B" src="https://img.shields.io/badge/W%26B-FFBE00?style=for-the-badge&amp;logo=weightsandbiases&amp;logoColor=black"/> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white"/></td>
+</tr>
+</tbody>
+</table>
 
 ---
 
@@ -94,16 +159,57 @@ I am a graduate researcher at AIMS Lab, Kyung Hee University, where I have been 
 
 ### Patents
 
-| # | Title | Reg. No. |
-|:-:|-------|:--------:|
-| 1 | **대규모 언어 모델 기반 의료 의사결정 모델 학습 프로그램**<br><sub>LLM-Based Medical Decision-Making Model Training Program</sub> | `C-2026-064511` |
-| 2 | **기억 기반 다중 에이전트 학습 및 의료 진단 시뮬레이션 프로그램**<br><sub>Memory-Based Multi-Agent Learning and Medical Diagnosis Simulation Program</sub> | `C-2026-064498` |
-| 3 | **해부학적 영역 마스킹을 이용한 뇌 자기공명영상 자기지도학습 프로그램**<br><sub>Self-Supervised Learning Program for Brain MRI Using Anatomical Region Masking</sub> | `C-2026-064497` |
-| 4 | **해부학적 다중 과제 학습과 자기 증류를 이용한 뇌 자기공명영상 특징 학습 프로그램**<br><sub>Brain MRI Feature Learning Program Using Anatomical Multi-Task Learning and Self-Distillation</sub> | `C-2026-064496` |
-| 5 | **다중 에이전트 대규모 언어 모델 기반 뇌파 활용 사용자 경험 설문지 생성 프로그램**<br><sub>EEG-Based UX Questionnaire Generation Program Using Multi-Agent LLM</sub> | `C-2025-042582` |
-| 6 | **대규모 언어 모델을 이용한 개인 맞춤형 사용자 경험 설문지 생성 프로그램**<br><sub>Personalized UX Questionnaire Generation Program Using LLM</sub> | `C-2025-042581` |
-| 7 | **멀티모달 사용자 경험 평가 분석 도구**<br><sub>Multimodal User Experience Evaluation Analysis Tool</sub> | `C-2023-053985` |
-| 8 | **사용자 경험 평가를 위한 멀티모달 데이터 분석 기반 인터랙티브 대시보드**<br><sub>Interactive Dashboard Based on Multimodal Data Analysis for UX Evaluation</sub> | `C-2023-044704` |
+<table width="100%">
+<thead>
+<tr>
+<th align="center">#</th>
+<th width="10000">Title</th>
+<th align="center">Reg.&nbsp;No.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td><strong>대규모 언어 모델 기반 의료 의사결정 모델 학습 프로그램</strong><br/><sub>LLM-Based Medical Decision-Making Model Training Program</sub></td>
+<td align="center"><code>C-2026-064511</code></td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td><strong>기억 기반 다중 에이전트 학습 및 의료 진단 시뮬레이션 프로그램</strong><br/><sub>Memory-Based Multi-Agent Learning and Medical Diagnosis Simulation Program</sub></td>
+<td align="center"><code>C-2026-064498</code></td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td><strong>해부학적 영역 마스킹을 이용한 뇌 자기공명영상 자기지도학습 프로그램</strong><br/><sub>Self-Supervised Learning Program for Brain MRI Using Anatomical Region Masking</sub></td>
+<td align="center"><code>C-2026-064497</code></td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td><strong>해부학적 다중 과제 학습과 자기 증류를 이용한 뇌 자기공명영상 특징 학습 프로그램</strong><br/><sub>Brain MRI Feature Learning Program Using Anatomical Multi-Task Learning and Self-Distillation</sub></td>
+<td align="center"><code>C-2026-064496</code></td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td><strong>다중 에이전트 대규모 언어 모델 기반 뇌파 활용 사용자 경험 설문지 생성 프로그램</strong><br/><sub>EEG-Based UX Questionnaire Generation Program Using Multi-Agent LLM</sub></td>
+<td align="center"><code>C-2025-042582</code></td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td><strong>대규모 언어 모델을 이용한 개인 맞춤형 사용자 경험 설문지 생성 프로그램</strong><br/><sub>Personalized UX Questionnaire Generation Program Using LLM</sub></td>
+<td align="center"><code>C-2025-042581</code></td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td><strong>멀티모달 사용자 경험 평가 분석 도구</strong><br/><sub>Multimodal User Experience Evaluation Analysis Tool</sub></td>
+<td align="center"><code>C-2023-053985</code></td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td><strong>사용자 경험 평가를 위한 멀티모달 데이터 분석 기반 인터랙티브 대시보드</strong><br/><sub>Interactive Dashboard Based on Multimodal Data Analysis for UX Evaluation</sub></td>
+<td align="center"><code>C-2023-044704</code></td>
+</tr>
+</tbody>
+</table>
 
 ---
 
