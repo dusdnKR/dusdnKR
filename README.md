@@ -121,7 +121,7 @@ I am a graduate researcher at AIMS Lab, Kyung Hee University, where I have been 
 
 ### Projects
 
-**KoEDUGPT** — GPT-powered chatbot providing accurate, up-to-date information about South Korea's college admission system, [edub.kr](https://www.edub.kr). Founding member (Sep 2023) → sole maintainer & developer (present). [![dusdnKR/koedugpt](https://img.shields.io/badge/dusdnKR%2Fkoedugpt-404040?style=flat-square&logo=github&logoColor=white)](https://github.com/dusdnKR/koedugpt) [![📰 Press](https://img.shields.io/badge/📰%20Press-8B0029?style=flat-square)](https://edu.donga.com/news/articleView.html?idxno=97784)
+**KoEDUGPT** — GPT-powered chatbot providing accurate, up-to-date information about South Korea's college admission system, [edub.kr](https://www.edub.kr). Founding member (Sep 2023) → sole maintainer & developer (present). [![📰 Press](https://img.shields.io/badge/📰%20Press-8B0029?style=flat-square)](https://edu.donga.com/news/articleView.html?idxno=97784) [![dusdnKR/koedugpt](https://img.shields.io/badge/dusdnKR%2Fkoedugpt-404040?style=flat-square&logo=github&logoColor=white)](https://github.com/dusdnKR/koedugpt)
 
 ---
 
